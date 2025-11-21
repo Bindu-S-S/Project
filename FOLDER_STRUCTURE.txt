@@ -1,0 +1,84 @@
+PORTFOLIO WEBSITE - FOLDER STRUCTURE
+=====================================
+
+portfolio-final/
+│
+├── GETTING_STARTED.txt         ← Read this first!
+├── START_HERE.md               ← Quick start guide
+├── QUICKSTART.md               ← Customization guide
+├── README.md                   ← Full documentation
+├── package.json                ← Dependencies & scripts
+├── .gitignore                  ← Git ignore file
+│
+├── public/                     ← Static files
+│   ├── index.html              ← Main HTML template
+│   └── manifest.json           ← PWA manifest
+│
+└── src/                        ← Source code
+    ├── index.js                ← App entry point
+    ├── index.css               ← Global styles
+    ├── App.js                  ← Main component
+    ├── App.css                 ← App styles
+    │
+    ├── components/             ← Reusable components
+    │   ├── Header/
+    │   │   ├── Header.js       ← Navigation bar
+    │   │   └── Header.css
+    │   └── Footer/
+    │       ├── Footer.js       ← Footer section
+    │       └── Footer.css
+    │
+    └── pages/                  ← Page components
+        └── Home/
+            ├── Home.js         ← Home page
+            ├── Home.css
+            └── sections/       ← Page sections
+                ├── Hero/
+                │   ├── Hero.js         ← Intro section
+                │   └── Hero.css
+                ├── About/
+                │   ├── About.js        ← About section
+                │   └── About.css
+                ├── Skills/
+                │   ├── Skills.js       ← Skills section
+                │   └── Skills.css
+                ├── Experience/
+                │   ├── Experience.js   ← Work experience
+                │   └── Experience.css
+                ├── Education/
+                │   ├── Education.js    ← Education
+                │   └── Education.css
+                └── Contact/
+                    ├── Contact.js      ← Contact form
+                    └── Contact.css
+
+TOTAL: 29 files
+
+KEY FILES TO CUSTOMIZE:
+=======================
+1. src/pages/Home/sections/Hero/Hero.js
+   → Your name, email, phone, bio
+
+2. src/pages/Home/sections/About/About.js
+   → Your professional story
+
+3. src/pages/Home/sections/Skills/Skills.js
+   → Your technical skills
+
+4. src/pages/Home/sections/Experience/Experience.js
+   → Your work experience
+
+5. src/pages/Home/sections/Education/Education.js
+   → Your education background
+
+6. src/pages/Home/sections/Contact/Contact.js
+   → Contact information & social links
+
+7. src/index.css
+   → Colors & global styles
+
+COMMANDS:
+=========
+npm install          → Install dependencies
+npm start            → Run development server
+npm run build        → Build for production
